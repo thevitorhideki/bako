@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎯 CTF Challenge - Bako
 
-## Getting Started
+Um desafio Capture The Flag (CTF) simples criado com Next.js e TypeScript.
 
-First, run the development server:
+## 🚀 Como Jogar
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+1. **Acesse a página inicial** - Você verá um carrossel com imagens
+2. **Encontre a flag escondida** - Passe o mouse sobre as imagens para revelar letras ocultas
+3. **Digite a flag** - Combine as letras encontradas para formar a palavra correta
+4. **Verifique** - Se a flag estiver correta, você será redirecionado para `/bako`
+5. **Veja seu IP** - Na página `/bako`, você verá seu endereço IP
+
+## 🎮 Mecânica do Jogo
+
+- **Flag correta**: `BAKO`
+- **Como encontrar**: Passe o mouse sobre cada imagem do carrossel
+- **Dica**: As letras aparecem apenas no hover, tornando o desafio mais interessante
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Next.js 14** - Framework React
+- **TypeScript** - Tipagem estática
+- **Tailwind CSS** - Estilização
+- **Radix UI** - Componentes acessíveis
+- **API ipify.org** - Para obter o IP do usuário
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── app/
+│   ├── page.tsx          # Página inicial com CTF
+│   ├── bako/
+│   │   └── page.tsx      # Página que mostra o IP
+│   └── layout.tsx        # Layout principal
+├── components/
+│   └── ui/               # Componentes UI
+└── lib/
+    └── utils.ts          # Utilitários
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Como Executar
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Instalar dependências
+npm install
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Executar em desenvolvimento
+npm run dev
 
-## Learn More
+# Acesse http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 Objetivo do CTF
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+O objetivo é testar a atenção do usuário e sua capacidade de observar detalhes. A flag está escondida de forma sutil, exigindo interação (hover) para ser descoberta.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔍 Dicas para Solucionadores
 
-## Deploy on Vercel
+1. **Observe atentamente** - Nem tudo é o que parece
+2. **Interaja** - Passe o mouse sobre os elementos
+3. **Combine** - As letras formam uma palavra
+4. **Tente** - Não há penalidade por tentativas incorretas
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Divirta-se resolvendo o desafio! 🎉**
